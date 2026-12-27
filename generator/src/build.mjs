@@ -1,7 +1,7 @@
 // Kontributsiyalarni o'qib, assets/ dagi SVG'larni va README'dagi sonni yangilaydi
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { refresh, load } from './data.mjs'
-import { build } from './shahar.mjs'
+import { build } from './orbita.mjs' // boshqa ko'rinish: ./shahar.mjs
 import * as P from './projects.mjs'
 
 const root = new URL('../../', import.meta.url)

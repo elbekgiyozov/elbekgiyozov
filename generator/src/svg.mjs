@@ -4,6 +4,8 @@ const font = (file) => readFileSync(new URL(`../fonts/${file}.woff2`, import.met
 const face = (name, file) => `@font-face{font-family:${name};src:url(data:font/woff2;base64,${font(file)}) format("woff2")}`
 
 export const FONTS = {
+  M8: face('M8', 'manrope'),
+  M6: face('M6', 'manrope5'),
   U: face('U', 'unbounded'),
   G: face('G', 'golos'),
 }
