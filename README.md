@@ -1,122 +1,14 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="atom, Elbek Giyozov. 2521 contributions in the last year"></picture></p>
 
-<!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:818cf8&height=200&section=header&text=Elbek%20Giyozov&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20·%20Uzbekistan&descAlignY=58&descSize=18&animation=fadeIn" />
+<p align="center">
+<a href="https://maktabtop.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/maktabtop-dark.svg"><img src="./assets/maktabtop-light.svg" width="244" alt="MaktabTop: 229 private schools, compared"></picture></a>
+<a href="https://kindergo.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kindergo-dark.svg"><img src="./assets/kindergo-light.svg" width="244" alt="KinderGo: SaaS that runs kindergartens"></picture></a>
+<a href="https://atomjs.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/atomjs-dark.svg"><img src="./assets/atomjs-light.svg" width="244" alt="atomjs: A coding lab for kids, in a tab"></picture></a>
+<a href="https://classhub.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/classhub-dark.svg"><img src="./assets/classhub-light.svg" width="244" alt="ClassHub: CRM for tutors and centres"></picture></a>
+<a href="https://blokk.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/blokk-dark.svg"><img src="./assets/blokk-light.svg" width="244" alt="blokk.uz: 6,400 squares, one brand each"></picture></a>
+<a href="https://atomtaxi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/atomtaxi-dark.svg"><img src="./assets/atomtaxi-light.svg" width="244" alt="AtomTaxi: Drive a Cobalt taxi in Tashkent"></picture></a>
+</p>
 
-</div>
+<p align="center">Six of fifteen live projects. The rest are at <a href="https://atomlabs.uz">atomlabs.uz</a>.</p>
 
-<br/>
-
-<div align="center">
-
-```
-     "It can be anything — as long as you put in the hard work."
-```
-
-</div>
-
----
-
-## 👋 About Me
-
-Hey, I'm **Atom** — a frontend developer from **Uzbekistan** who genuinely loves what he builds.
-
-- 🔭 Currently working on **ClassHub** — a SaaS platform for private tutors
-- 🌱 Always learning, always building something new
-- 💡 I don't like doing the same job twice — automation is my answer
-- 🎯 Idealist by nature, pragmatist by necessity
-- ⚡ Warning: sarcasm included at no extra charge
-
----
-
-## 🛠 Tech Stack
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2306B6D4.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%237952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-%23764ABC.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-%23443E38.svg?style=for-the-badge&logo=react&logoColor=white)
-
-![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=elbekgiyozov&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
-&nbsp;&nbsp;
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elbekgiyozov&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=elbekgiyozov&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## ⏱ Coding Activity
-
-<div align="center">
-
-[![wakatime](https://wakatime.com/badge/user/018d6315-9e1f-43e0-b4a5-8e5e402d8778.svg?style=for-the-badge)](https://wakatime.com/@018d6315-9e1f-43e0-b4a5-8e5e402d8778)
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=elbekgiyozov&theme=tokyo-night&hide_border=true&area=true" width="90%" />
-
-</div>
-
----
-
-## 🚀 Featured Project
-
-<div align="center">
-
-| 🏫 ClassHub |
-|---|
-| A SaaS platform built for private tutors in Uzbekistan. Group management, attendance tracking, payment monitoring — all in one dashboard. |
-| `React` `TypeScript` `Next.js` `Firebase` `Tailwind CSS` |
-
-</div>
-
----
-
-## 🌐 Find Me Online
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/giyozov.uz-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://giyozov.uz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/elbekgiyozov)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/elbekgiyozov)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/elbekgiyozov)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/atom_017)
-[![Channel](https://img.shields.io/badge/TG%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/atom_webdev)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/elbekgiyozov)
-
-</div>
-
----
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=elbekgiyozov&label=Profile+Views&color=6366f1&style=for-the-badge)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:818cf8,100:6366f1&height=120&section=footer&animation=fadeIn" />
-
-</div>
+<p align="center"><a href="https://atomlabs.uz">atomlabs.uz</a> &nbsp;·&nbsp; <a href="https://giyozov.uz">giyozov.uz</a> &nbsp;·&nbsp; <a href="https://t.me/atom_017">Telegram</a> &nbsp;·&nbsp; <a href="https://t.me/atom_webdev">Channel</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/elbekgiyozov">LinkedIn</a> &nbsp;·&nbsp; <a href="https://instagram.com/elbekgiyozov">Instagram</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/c/elbekgiyozov">YouTube</a></p>
