@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="atom, Elbek Giyozov. 2530 contributions in the last year"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="atom, Elbek Giyozov. 2532 contributions in the last year"></picture></p>
 
 <p align="center">
 <a href="https://maktabtop.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/maktabtop-dark.svg"><img src="./assets/maktabtop-light.svg" width="370" alt="MaktabTop: 229 private schools, compared"></picture></a>
